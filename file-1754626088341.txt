@@ -1,0 +1,21 @@
+{
+  "name": "Notes — Offline PWA",
+  "short_name": "Notes",
+  "start_url": "/?source=pwa",
+  "display": "standalone",
+  "background_color": "#0ea5e9",
+  "theme_color": "#0ea5e9",
+  "description": "A simple note-taking app with offline support.",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='192' height='192'><rect width='100%25' height='100%25' fill='%230ea5e9'/><g transform='translate(36,34)' fill='white'><path d='M86.7 8.3c-4.2-4.2-11-4.2-15.2 0L13 66.8c-0.9 0.9-1.5 2-1.8 3.2l-5.5 27.5c-0.7 3.3 2.3 6.3 5.6 5.6l27.5-5.5c1.2-0.3 2.3-0.9 3.2-1.8L86.7 23.5c4.2-4.2 4.2-11 0-15.2z'/></g></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512'><rect width='100%25' height='100%25' fill='%230ea5e9'/><g transform='translate(100,90)' fill='white'><path d='M230 22c-10-10-26-10-36 0L48 168c-2 2-3 4-4 6l-14 70c-2 8 6 15 14 14l70-14c2-1 4-2 6-4L230 58c10-10 10-26 0-36z'/></g></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
